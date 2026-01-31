@@ -1,0 +1,22 @@
+.env
+server/credentials.json.env
+credentials.json
+server/.env
+
+node_modules
+server/uploads
+
+# Ignore all .env files in any folder
+.env
+**/.env
+
+# Ignore credentials
+credentials.json
+**/credentials.json
+
+# Ignore all node_modules
+node_modules/
+**/node_modules/
+
+# Ignore uploads
+server/uploads
